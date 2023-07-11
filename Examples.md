@@ -1,6 +1,6 @@
 
 
-## ✨ Converting `Integer`:
+## ✨ Converting `Integer`
 <details>
 <summary>Click to see the example code...</summary>
 
@@ -13,10 +13,9 @@ assertEquals("one thousand two hundred thirty-four", valueAsWords);
 </details>
 
 
-***
 
 
-## ✨ Converting `Long`:
+## ✨ Converting `Long`
 <details>
 <summary>Click to see the example code...</summary>
 
@@ -29,10 +28,10 @@ assertEquals("one quintillion", valueAsWords);
 </details>
 
 
-***
 
 
-## ✨ Converting `BigDecimal` with default currency:
+
+## ✨ Converting `BigDecimal` with default currency
 <details>
 <summary>Click to see the example code...</summary>
 
@@ -45,10 +44,10 @@ assertEquals("one thousand two hundred thirty-four £ 56/100", moneyAsWords);
 </details>
 
 
-***
 
 
-## ✨ Providing customized `Currency`:
+
+## ✨ Providing customized `Currency`
 <details>
 <summary>Click to see the example code...</summary>
 

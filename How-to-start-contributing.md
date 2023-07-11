@@ -3,6 +3,6 @@ We are happy to invite you to contribute to our repository! Your contributions c
 
 You can contribute to the open source in many ways:
 - Reporting Bugs
-- Requesting a new features in Issues
+- [Requesting a new features in Issues](https://github.com/allegro/tradukisto/wiki/Requesting-a-new-features-in-Issues)
 - [Creating Pull Requests](https://github.com/allegro/tradukisto/wiki/Create-your-first-Pull-Request)
 - Sharing the project with other people (recommending, blogging, making tutorials etc.)

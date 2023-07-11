@@ -1,4 +1,4 @@
-**We are open to contribution. **
+**We are open for contributing.**
 We are happy to invite you to contribute to our repository! Your contributions can make a significant impact and help shape the future of project tradukisto. No matter if you're an experienced developer or a beginner, there is a space for you to contribute your skills and ideas.
 
 

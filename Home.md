@@ -1,8 +1,4 @@
-Tradukisto
-==========
-
-
-## Introduction
+## Introduction to Tradukisto
 
 Tradukisto is a powerful Java library designed to **convert numbers** into their corresponding **word representations**.
 

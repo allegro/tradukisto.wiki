@@ -1,5 +1,4 @@
 
-## Usage
 > Note: Tradukisto can handle only values with no more than two digits after the decimal point.
 ### Add `tradukisto` as a dependency:
 

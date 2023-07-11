@@ -66,11 +66,11 @@ git add .
 git commit -m "description of your changes"
 git push
 ```
-## 🧡 Open your Pull Request 
+## Open your Pull Request 
 1. Go to your fork and see [branches](https://github.com/your-name/tradukisto/branches).
 2. Find your branch. 
 3. Click "New Pull Request".
 4. Add description to your Pull Request. Remember to add link to the issue (from "Issues" section) which you decided to solve.
 5. Add label "looks for reviewer".
 
-That's all. We will make code review. Remember to ask for support if you have trouble with code - we are open to help you. :)
+🧡 That's all. We will make code review. Remember to ask for support if you have trouble with code - we are open to help you. :)

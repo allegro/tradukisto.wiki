@@ -1,1 +1,1 @@
-See current [releases](https://github.com/allegro/tradukisto/releases)
+See current [releases](https://github.com/allegro/tradukisto/releases).

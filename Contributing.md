@@ -77,4 +77,4 @@ Find your branch. Click "New Pull Request".
 Add description to your Pull Request. Remember to add link to the issue (from "Issues" section) which you decided to solve.
 Add label "looks for reviewer".
 
-## That's all. We will make code review and support you if you have trouble with code.
+That's all. We will make code review. Remember to ask for support if you have trouble with code - we are open to help you. :)

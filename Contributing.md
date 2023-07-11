@@ -20,11 +20,11 @@ If you come across an issue that interests you, please leave a comment under the
 
 4. Click Create fork.
 
-## Clone your fork to your computer
+## Clone your fork
 Open terminal. Go to the expected directory - for example:
 `cd ~/Projects/`.
 
-Clone your forked repository:
+Clone your fork repository to your compute:
 ```
 git clone git@github.com:your-username/tradukisto.git
 ```

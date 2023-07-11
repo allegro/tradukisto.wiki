@@ -1,7 +1,7 @@
 
 ## Usage
 > Note: Tradukisto can handle only values with no more than two digits after the decimal point.
-### Step 1: Add `tradukisto` as a dependency:
+### Add `tradukisto` as a dependency:
 
 ```java
 dependencies {
@@ -9,7 +9,7 @@ dependencies {
 }
 ```
 
-### Step 2: Use tradukisto in your code:
+### Use tradukisto in your code:
 Select expected language - for example `FRENCH_INTEGER`:
 ```java
 ValueConverters intConverter = ValueConverters.FRENCH_INTEGER;

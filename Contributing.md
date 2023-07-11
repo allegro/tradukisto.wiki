@@ -20,7 +20,7 @@ If you come across an issue that interests you, please leave a comment under the
 
 4. Click Create fork.
 
-## Clone your repository to your computer
+## Clone your fork to your computer
 Open terminal. Go to the expected directory - for example:
 `cd ~/Projects/`.
 

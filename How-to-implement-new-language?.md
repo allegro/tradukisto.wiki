@@ -12,7 +12,7 @@
 - [Step 3: Create Values](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#step-3-create-values)
   - [Create {Language}Values.java file](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#create-languagevaluesjava-file)
   - [Define needed Values:](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#define-needed-values)
-- [Code is done](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#done)
+- [Step 4: Push changes to the Github and create Pull Request](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#done)
 
 Adding new language can be easy or more demanding - depending on how numeral system in your language is similar to other languages (english, arabic, german, slavic etc.) and how many grammar exceptions it have.
 
@@ -326,7 +326,7 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
     }
 ```
 
-### Code is done
+### Step 4: Push changes to the Github and create Pull Request
 You can run tests and check if they passes. If yes, you can [create your first Pull Request
 ](https://github.com/allegro/tradukisto/wiki/Create-your-first-Pull-Request).
 

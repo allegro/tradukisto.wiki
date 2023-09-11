@@ -1,3 +1,19 @@
+# Contents
+- [Step 1: Implement unit tests](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#step-1-implement-unit-tests)
+  - [Test-Driven Development](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#test-driven-development)
+  - [Adjust the unit tests to your needs](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#adjust-the-unit-tests-to-your-needs)
+  - [Edit additional tests](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#edit-additional-tests)
+  - [How to run your new tests?](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#how-to-run-your-new-tests)
+- [Step 2: Create the Container for new language](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#step-2-create-the-container-for-new-language)
+  - [Implementation of simple container](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#implementation-of-simple-container)
+  - [Implementation of more advanced container](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#implementation-of-more-advanced-container)
+  - [How to decide which Container do you need to use?](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#how-to-decide-which-container-do-you-need-to-use)
+
+- [Step 3: Create Values](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#step-3-create-values)
+  - [Create {Language}Values.java file](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#create-languagevaluesjava-file)
+  - [Define needed Values:](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#define-needed-values)
+- [Code is done](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F#done)
+
 Adding new language can be easy or more demanding - depending on how numeral system in your language is similar to other languages (english, arabic, german, slavic etc.) and how many grammar exceptions it have.
 
 How to implement changes?
@@ -310,7 +326,7 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
     }
 ```
 
-### Done
+### Code is done
 You can run tests and check if they passes. If yes, you can [create your first Pull Request
 ](https://github.com/allegro/tradukisto/wiki/Create-your-first-Pull-Request).
 

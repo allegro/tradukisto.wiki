@@ -285,7 +285,7 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
     }
 ```
 
-- define default currency
+- define default [currency](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L71)
 ```java
     @Override
     public String currency() {
@@ -294,15 +294,18 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
 
 ```
 
-- and if it needed define `twoDigitsNumberSeparator`:
+- and if it needed define [`twoDigitsNumberSeparator`](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L75C1-L78C6):
 ```java
-    // defines if numbers should be separated by space or other character (for example _twenty-two_ (english separator is `-`), _dwadzieścia dwa_ (polish has space separator ` `)).
+    // defines if numbers should be separated by space or other character (for example 22=twenty-two (english separator is `-`), 22=dwadzieścia dwa (polish has space separator ` `)).
     @Override
     public char twoDigitsNumberSeparator() { 
         return '-';
     }
 ```
 
+### Done
+You can run tests and check if they passes. If yes, you can [create your first Pull Request
+](https://github.com/allegro/tradukisto/wiki/Create-your-first-Pull-Request).
 
 
 Feel free to ask if you have more questions, we will try to help you.

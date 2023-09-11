@@ -42,6 +42,7 @@ git add .
 git commit -m "description of your changes"
 git push
 ```
+For more information see [the guide how to implement new language](https://github.com/allegro/tradukisto/wiki/How-to-implement-new-language%3F).
 
 ## Write and run tests
 After you add your code, you need to write tests to ensure everything works fine. Don't be scared - it's easy. 😊

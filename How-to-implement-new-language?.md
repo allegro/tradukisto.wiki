@@ -1,11 +1,13 @@
 Adding new language can be easy or more demanding - depending on how numeral system in your language is similar to other languages (english, arabic, german, slavic etc.) and how many grammar exceptions it have.
 
 How to implement changes?
-### Step 1: Implement unit tests
+## Step 1: Implement unit tests
+### Test-Driven Development
 We encourage you to create unit tests first before you start write code. It is named Test-Driven Development and is known as good engineering practice - you can read more about TDD paradigm [here](https://dev.to/scc33/what-is-tdd-1mi7). 
 Creating tests will be really helpful for you, because after every change in code you can just hit the button and see if your code works properly in every corner case. 
 
-You can copy below code to new groovy file `src/test/groovy/pl/allegro/finance/tradukisto/internal/languages/{yourLanguage}/{yourLanguage}ValuesTest.groovy` and change translations to your language.
+### Adjust the unit tests to your needs
+You can copy below code to a new groovy file `src/test/groovy/pl/allegro/finance/tradukisto/internal/languages/{yourLanguage}/{yourLanguage}ValuesTest.groovy` and change translations to your language.
 
 ```groovy
 package pl.allegro.finance.tradukisto.internal.languages.english // todo: change it to your language
@@ -143,18 +145,20 @@ class EnglishValuesTest extends Specification {
 }
 ```
 
-Also edit tests: 
+### Edit additional tests
+List of the tests:
 - https://github.com/allegro/tradukisto/blob/master/src/test/groovy/pl/allegro/finance/tradukisto/LongValueConvertersTest.groovy#L21
 - https://github.com/allegro/tradukisto/blob/master/src/test/groovy/pl/allegro/finance/tradukisto/MoneyConvertersTest.groovy#L53
 - https://github.com/allegro/tradukisto/blob/master/src/test/groovy/pl/allegro/finance/tradukisto/ValueConvertersTest.groovy#L53
 - https://github.com/allegro/tradukisto/blob/master/src/test/groovy/pl/allegro/finance/tradukisto/ValueConvertersTest.groovy#L96
 - https://github.com/allegro/tradukisto/blob/master/src/test/groovy/pl/allegro/finance/tradukisto/ValueConvertersTest.groovy#L142
 
-#### How to run your new tests?
+### How to run your new tests?
 You can run unit tests in terminal with `./gradlew test` or [green button](https://www.jetbrains.com/help/idea/performing-tests.html) in Intellij Idea code editor. Currently it will not compile until you will create dedicated `Container` for your language.
 
 
-### Step 2: Create the `Container` for new language
+## Step 2: Create the `Container` for new language
+### Implementation of simple container
 New language needs to have implementation for `Container`. [Easiest implementation](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/Container.java#L119C2-L121C6) of this looks like that:
 ```java
 // in Container.java class
@@ -163,7 +167,7 @@ New language needs to have implementation for `Container`. [Easiest implementati
     }
 ```
 
-
+### Implementation of more advanced container
 Depending on how the language works or having conjugation, gender forms, custom chunking (typically divider is for 3 numbers, but for India is 2) etc. it may be needed to define more advanced container with custom implementations for counting. Code example for more [advanced container](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/Container.java#L178) can look like:
 ```java
     public static Container italianContainer() {
@@ -182,10 +186,13 @@ Depending on how the language works or having conjugation, gender forms, custom 
         return new Container(converter, null, bigDecimalBankingMoneyValueConverter);
     }
 ```
+
+### How to decide which Container do you need to use?
 If you don't know how to classify your language, start from the easy implementation. Run tests and check if they passes. If not - you need to implement custom `Converters` (about it I will talk later).
 
 
-### Step 3: Create `Values`
+## Step 3: Create `Values`
+### Create {Language}Values.java file
 Create a file in package `pl.allegro.finance.tradukisto.internal.languages.{yourLanguage}` with name `{YourLanguage}Values.java` (for example `EnglishValues.java`):
 ```java
 package pl.allegro.finance.tradukisto.internal.languages.english; // change package
@@ -224,8 +231,8 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
 }
 ```
 
-#### Define Values:
-- translations for [base numbers](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L17): 
+### Define needed Values:
+1. translations for [base numbers](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L17): 
 ```java
   @Override
     public Map<Integer, GenderForms> baseNumbers() {
@@ -271,7 +278,7 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
     }
 ```
 
-- translations for [plural forms (thousands, millions etc)](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L60):
+2. translations for [plural forms (thousands, millions etc)](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L60):
 ```java
    public List<PluralForms> pluralForms() {
         return Arrays.asList(
@@ -285,7 +292,7 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
     }
 ```
 
-- define default [currency](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L71)
+3. Define default [currency](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L71)
 ```java
     @Override
     public String currency() {
@@ -294,7 +301,7 @@ public class EnglishValues implements BaseValues { // todo: change name of this 
 
 ```
 
-- and if it needed define [`twoDigitsNumberSeparator`](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L75C1-L78C6):
+4. Define [`twoDigitsNumberSeparator`](https://github.com/allegro/tradukisto/blob/54e45ee94e13aae69aa64e01d934425c8bd0ed01/src/main/java/pl/allegro/finance/tradukisto/internal/languages/english/EnglishValues.java#L75C1-L78C6):
 ```java
     // defines if numbers should be separated by space or other character (for example 22=twenty-two (english separator is `-`), 22=dwadzieścia dwa (polish has space separator ` `)).
     @Override

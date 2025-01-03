@@ -23,7 +23,8 @@ We encourage you to create unit tests first before you start write code. It is n
 Creating tests will be really helpful for you, because after every change in code you can just hit the button and see if your code works properly in every corner case. 
 
 ### Adjust the unit tests to your needs
-You can copy below code to a new groovy file `src/test/groovy/pl/allegro/finance/tradukisto/internal/languages/{yourLanguage}/{yourLanguage}IntegerValuesTest.groovy` and change translations to your language.
+You can copy below code to a new groovy file `src/test/groovy/pl/allegro/finance/tradukisto/internal/languages/{yourLanguage}/{yourLanguage}IntegerValuesTest.groovy` and change translations to your language. 
+> Note: currently we have validation to fill all required translations in dataset. If you miss some required number - tests will fail with description what translation is missing.
 
 ```groovy
 package pl.allegro.finance.tradukisto.internal.languages.english // todo: change it to your language package

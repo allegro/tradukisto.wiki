@@ -18,7 +18,7 @@ or resolve the converter dynamically based on the user's locale:
 ```
         // given
         Locale locale = Locale.forLanguageTag("es-ES");
-        var converter = getByLocaleOrDefault(locale, ENGLISH_INTEGER); // will fallback to english on unknown Locale
+        var converter = getByLocaleOrDefault(locale, ENGLISH_INTEGER);
 
         // when
         String result = converter.asWords(123);
@@ -31,7 +31,7 @@ If a locale is not supported, the converter falls back to the provided default:
 
 ```
         // given
-        Locale locale = Locale.forLanguageTag("xx-XX");
+        Locale locale = Locale.forLanguageTag("xx-XX"); // unknown
         var converter = ValueConverters.getByLocaleOrDefault(locale, ValueConverters.ENGLISH_INTEGER);
 
         // when

@@ -4,7 +4,7 @@
 
 ```java
 dependencies {
-    implementation("pl.allegro.finance:tradukisto:3.5.0")
+    implementation("pl.allegro.finance:tradukisto:4.3.2")
 }
 ```
 

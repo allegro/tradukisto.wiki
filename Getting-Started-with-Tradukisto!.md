@@ -14,6 +14,34 @@ Select expected language - for example `FRENCH_INTEGER`:
 ValueConverters intConverter = ValueConverters.FRENCH_INTEGER;
 ```
 
+or resolve the converter dynamically based on the user's locale:
+```
+        // given
+        Locale locale = Locale.forLanguageTag("es-ES");
+        var converter = getByLocaleOrDefault(locale, ENGLISH_INTEGER); // will fallback to english on unknown Locale
+
+        // when
+        String result = converter.asWords(123);
+
+        // then
+        assertEquals("ciento veintitrés", result);
+```
+
+If a locale is not supported, the converter falls back to the provided default:
+
+```
+        // given
+        Locale locale = Locale.forLanguageTag("xx-XX");
+        var converter = ValueConverters.getByLocaleOrDefault(locale, ValueConverters.ENGLISH_INTEGER);
+
+        // when
+        String result = converter.asWords(123);
+ 
+        // then
+        assertEquals("one hundred twenty-three", result);
+```
+
+
 ### Use the converter
 
 You can now easily reuse the converter in your code wherever you need it:
